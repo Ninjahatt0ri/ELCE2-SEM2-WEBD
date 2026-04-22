@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Countdown Timer</title>
+</head>
+<body>
+
+  <h2>Countdown Timer</h2>
+
+  <input type="number" id="num" placeholder="Enter a number">
+  <button onclick="startCountdown()">Start</button>
+
+  <p id="result"></p>
+
+  <script>
+    function startCountdown() {
+      let n = document.getElementById("num").value;
+      let output = "";
+
+      // Loop for countdown
+      for (let i = n; i >= 0; i--) {
+        output += i + " ";
+      }
+
+      // Display result dynamically
+      document.getElementById("result").innerHTML = output;
+    }
+  </script>
+
+</body>
+</html>
